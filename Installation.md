@@ -22,7 +22,7 @@ systemctl enable --now systempub
 systemctl status systempub
 ```
 
-For keeping SystemPub up to date, see [[Updates]].
+For keeping SystemPub up to date, see [[Automatic-updates]].
 
 ## Configuration
 
